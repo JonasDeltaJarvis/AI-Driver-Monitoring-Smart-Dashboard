@@ -178,6 +178,5 @@ Built as part of an independent engineering portfolio while studying A-Level Mat
 ## Author
  
 **Jonas Mukendenge**  
-A-Level Student | Aspiring Mechatronics / Electrical Engineer  
-Zambia
+
  
