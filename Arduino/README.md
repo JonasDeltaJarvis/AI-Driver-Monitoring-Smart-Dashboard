@@ -8,7 +8,7 @@ This folder contains the Arduino control code for the AI Driver Monitoring Smart
  
 | File | Description |
 |------|-------------|
-| `main.ino` | Full Arduino control code: motor control, alcohol detection, alert levels, and serial communication |
+| `AI Driver Monitoring Smart Dashboard.ino` | Full Arduino control code: motor control, alcohol detection, alert levels, and serial communication |
  
 ---
  
